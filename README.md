@@ -1,0 +1,2 @@
+# Akari-first-go
+go
